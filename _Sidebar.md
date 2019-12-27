@@ -3,7 +3,7 @@
 
 [1. 회원 API](https://github.com/Fundito/Fundito-Server/wiki/1.-User-API)
 
-[2. 투자 API](https://github.com/Fundito/Fundito-Server/wiki/2.-Fund-API)
+[2. 투자 API](https://github.com/Fundito/Fundito-Server/wiki/2.-Funding-API)
 
 [3. 상점 정보 API](https://github.com/Fundito/Fundito-Server/wiki/3.-Store-info-API)
 

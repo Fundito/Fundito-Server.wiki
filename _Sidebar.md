@@ -1,7 +1,6 @@
 [fundito 홈](https://github.com/Fundito/Fundito-Server/wiki) 
 ***
-[ERD 설계](https://github.com/Fundito/Fundito-Server/wiki/) 
-***
+
 [회원 API](https://github.com/kwonhyeona/rescat-backend/wiki/3.1.-User-API)
 
 [후원 API](https://github.com/kwonhyeona/rescat-backend/wiki/3.2.-Funding-API)

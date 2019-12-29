@@ -5,7 +5,7 @@
 
 [2. 투자(Funding) API](https://github.com/Fundito/Fundito-Server/wiki/2.-Funding-API)
 
-[3. 상점 정보(Store info) API](https://github.com/Fundito/Fundito-Server/wiki/3.-Store-info-API)
+[3. 가게 정보(Store info) API](https://github.com/Fundito/Fundito-Server/wiki/3.-Store-info-API)
 
 [4. 펀딩 정보(Store fund) API](https://github.com/Fundito/Fundito-Server/wiki/4.-Store-fund-API)
 

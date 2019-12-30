@@ -13,4 +13,5 @@
 
 [6. 알림(Notification) API](https://github.com/Fundito/Fundito-Server/wiki/6.-Notification-API)
 
+[7. 카드(Card) API](https://github.com/Fundito/Fundito-Server/wiki/7.-Card-API)
 ***
